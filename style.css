@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Anton&display=swap');
+
+
+body{
+  background-image: url("Photo_grp.png");
+  background-repeat: no-repeat;
+  background-color: rgb(251, 247, 240);
+  background-position: right bottom;
+  background-size: 575px
+
+}
+
+h1 {
+  text-align: center;
+  font-size: 40px;
+  text-decoration: underline;
+  color: rgb(239, 71, 149);
+  font-family: 'Anton', sans-serif;
+  
+}
+
+h2 {
+  font-size: 25px;
+  color:  rgb(43, 97, 64);
+}
+
+h3 {
+  font-size: 30px;
+  text-decoration: underline;
+  color: rgb(43, 97, 64);
+}
+
+a {
+  color: rgb(239, 71, 149);
+}
+
+p{
+  font-size: 18px;
+}
+
+h4{
+  color: blueviolet;
+  font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif
+}
